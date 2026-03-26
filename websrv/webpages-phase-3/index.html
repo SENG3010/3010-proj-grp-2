@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>ECU CS Dashboard</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="top-nav">
+		<div class="nav-container">
+			<div class="logo">
+				ECU CS Dashboard
+			</div>
+			<nav class="nav-links">
+				<a href="index.html" class="active">Faculty</a>
+				<a href="courses.html">Courses</a>
+				<a href="sch.html">SCH Drilldown</a>
+				<a href="fte.html">FTE</a>
+				<a href="committees.html">Faculty Committees</a>
+				<a href="resources.html">Resources</a>
+			</nav>
+		</div>
+	</header>
+
+	<div class="sub-nav">
+		<a href="index.html" class="active">Faculty</a>
+	</div>
+
+	<main class="main-content">
+
+		<div class="table-controls">
+			<div class="entries-control">
+				<label>Show</label>
+				<select id="entries-count">
+					<option value="3">3</option>
+					<option value="5">5</option>
+					<option value="10">10</option>
+				</select>
+				<span>entries</span>
+				</label>
+			</div>
+
+			<div class="filter-control">
+				<label for="global-filter">Filter</label>
+				<input type="text" id="global-filter" placeholder="Search...">
+			</div>
+		</div>
+
+		<div class="table-wrapper">
+			<table class="dashboard-table">
+				<thead>
+					<tr>
+						<th>Name <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Rank <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Email <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Phone <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Office <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Research Interests <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Remarks <span class="sort-arrows">&#9650;&#9660;</span></th>
+					</tr>
+					<tr class="filter-row">
+						<th><input type="text" placeholder="Name"></th>
+						<th><input type="text" placeholder="Rank"></th>
+						<th><input type="text" placeholder="Email"></th>
+						<th><input type="text" placeholder="Phone"></th>
+						<th><input type="text" placeholder="Office"></th>
+						<th><input type="text" placeholder="Research"></th>
+						<th><input type="text" placeholder="Remarks"></th>
+					</tr>
+				</thead>
+				<tbody id="faculty-table-body">
+					<!--Space for the data to be pulled into-->
+				</tbody>
+			</table>
+		</div>
+		<div class="table-footer">
+			<div class="table-info">
+				Showing 1 to 3 of 3 entries
+			</div>
+
+			<div class="pagination">
+				<button class="page-btn" disabled>Previous</button>
+				<button class="page-btn active" >1</button>
+				<button class="page-btn" disabled>Next</button>
+			</div>
+		</div>
+	</main>
+<script src="script.js"></script>
+</body>
+</html> 

@@ -1,0 +1,88 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>ECU CS Dashboard</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="top-nav">
+		<div class="nav-container">
+			<div class="logo">
+				ECU CS Dashboard
+			</div>
+			<nav class="nav-links">
+				<a href="index.html" class="active">Faculty</a>
+				<a href="courses.html">Courses</a>
+				<a href="sch.html">SCH Drilldown</a>
+				<a href="fte.html">FTE</a>
+				<a href="committees.html">Faculty Committees</a>
+				<a href="resources.html">Resources</a>
+			</nav>
+		</div>
+	</header>
+
+	<div class="sub-nav">
+		<a href="courses.html" class="active">Course Info</a>
+		<a href="#">Course Directors</a>
+		<a href="#">Course Schedule History</a>
+		<a href="#">SCH Generated</a>
+	</div>
+
+	<main class="main-content">
+
+		<div class="table-controls">
+			<div class="column-visibility-control">
+				<button type="button" class="column-visibility-btn">Column Visibility</button>
+			</div>
+
+			<div class="filter-controls">
+				<label for="courses-filter">Filter</label>
+				<input type="text" id="courses-filter" name="courses-filter">
+			</div>
+		</div>
+
+		<div class="table-wrapper">
+			<table class="dashboard-table">
+				<thead>
+					<tr>
+						<th>Number <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Title <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>GU <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>CH <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Frequency <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Active <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Description <span class="sort-arrows">&#9650;&#9660;</span></th>
+					</tr>
+					<tr class="filter-row">
+						<th><input type="text" id="filter-number" placeholder="Number"></th>
+						<th><input type="text" id="filter-title" placeholder="Title"></th>
+						<th><input type="text" id="filter-gu" placeholder="GU"></th>
+						<th><input type="text" id="filter-ch" placeholder="CH"></th>
+						<th><input type="text" id="filter-frequency" placeholder="Frequency"></th>
+						<th><input type="text" id="filter-active" placeholder="Active"></th>
+						<th><input type="text" id="filter-description" placeholder="Description"></th>
+					</tr>
+				</thead>
+				<tbody id="courses-table-body">
+					<!--Space for the data to be pulled into-->
+				</tbody>
+			</table>
+		</div>
+		<div class="table-footer">
+			<div class="table-info">
+				Showing  to 0 of 0 entries
+			</div>
+
+			<div class="pagination">
+				<button class="page-btn" disabled>Previous</button>
+				<button class="page-btn active" >1</button>
+				<button class="page-btn" disabled>Next</button>
+			</div>
+		</div>
+	</main>
+<script src="script.js"></script>
+</body>
+</html>

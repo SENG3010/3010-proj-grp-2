@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>ECU CS Dashboard</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="top-nav">
+		<div class="nav-container">
+			<div class="logo">
+				ECU CS Dashboard
+			</div>
+			<nav class="nav-links">
+				<a href="index.html" class="active">FTE</a>
+				<a href="courses.html">Courses</a>
+				<a href="sch.html">SCH Drilldown</a>
+				<a href="fte.html">FTE</a>
+				<a href="committees.html">Faculty Committees</a>
+				<a href="resources.html">Resources</a>
+			</nav>
+		</div>
+	</header>
+
+	<div class="sub-nav">
+		<a href="fte.html" class="active">FTE History</a>
+	</div>
+
+	<main class="main-content">
+
+		<div class="table-controls">
+			<div class="entries-control">
+				<label>Show</label>
+				<select id="fte-entries-count">
+					<option value="3">3</option>
+					<option value="5">5</option>
+					<option value="10">10</option>
+				</select>
+				<span>entries</span>
+				</label>
+			</div>
+
+			<div class="filter-controls">
+				<label for="fte-global-filter">Filter</label>
+				<input type="text" id="fte-lobal-filter" placeholder="Search...">
+			</div>
+		</div>
+
+		<div class="table-wrapper">
+			<table class="dashboard-table fte-table">
+				<thead>
+					<tr>
+						<th>Faculty <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Year <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>Semester <span class="sort-arrows">&#9650;&#9660;</span></th>
+						<th>FTE <span class="sort-arrows">&#9650;&#9660;</span></th>
+					</tr>
+					<tr class="filter-row">
+						<th><input type="text" placeholder="Faculty"></th>
+						<th><input type="text" placeholder="Year"></th>
+						<th><input type="text" placeholder="Semester"></th>
+						<th><input type="text" placeholder="FTE"></th>
+					</tr>
+				</thead>
+				<tbody id="fte-table-body">
+					<!--Space for the data to be pulled into-->
+				</tbody>
+			</table>
+		</div>
+		<div class="table-footer">
+			<div class="table-info">
+				Showing 1 to 3 of 3 entries
+			</div>
+
+			<div class="pagination">
+				<button class="page-btn" disabled>Previous</button>
+				<button class="page-btn active" >1</button>
+				<button class="page-btn" disabled>Next</button>
+			</div>
+		</div>
+	</main>
+<script src="script.js"></script>
+</body>
+</html> 
